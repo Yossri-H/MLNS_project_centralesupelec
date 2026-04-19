@@ -1,0 +1,10 @@
+Dataset,Model,Accuracy,Macro_F1,NMI,Best_Epoch,Time/Epoch (s),Peak GPU Mem (MB),lr_used,dropout_used,hidden_used
+Cora,GCN,0.801,0.7949,0.5944,589,0.04331,0.0,0.001,0.5,128
+Cora,GAT,0.786,0.7814,0.5722,38,0.03492,0.0,0.005,0.6,128
+Cora,GraphTransformer,0.679,0.6794,0.4436,51,0.02703,0.0,0.001,0.3,128
+CiteSeer,GCN,0.664,0.6314,0.3901,481,0.08479,0.0,0.001,0.5,128
+CiteSeer,GAT,0.651,0.6338,0.388,30,0.06697,0.0,0.005,0.6,128
+CiteSeer,GraphTransformer,0.498,0.4814,0.2128,38,0.03574,0.0,0.001,0.3,128
+Ego-Facebook,GCN,0.9714,0.9651,0.9345,1488,0.02167,0.0,0.001,0.5,128
+Ego-Facebook,GAT,0.9429,0.9399,0.8751,113,0.01173,0.0,0.005,0.6,128
+Ego-Facebook,GraphTransformer,0.9429,0.9342,0.8951,133,0.02173,0.0,0.0005,0.5,256
